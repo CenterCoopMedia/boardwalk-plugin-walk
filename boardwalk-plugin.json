@@ -1,8 +1,8 @@
 {
   "manifestVersion": 1,
-  "id": "boardwalk-electricity-starter",
-  "name": "New Jersey electricity",
-  "description": "Residential electricity prices in New Jersey from EIA table 5.6.A.",
+  "id": "walk-electricity-test",
+  "name": "Electricity walk test",
+  "description": "Test plugin that sends New Jersey residential electricity prices from EIA table 5.6.A. For development only.",
   "maintainers": ["jamditis"],
   "version": "0.1.0",
   "hostApi": "2026-12",
