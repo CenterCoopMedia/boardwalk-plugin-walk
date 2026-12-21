@@ -2,9 +2,9 @@
   "manifestVersion": 1,
   "id": "walk-electricity-test",
   "name": "Electricity walk test",
-  "description": "Test plugin that sends New Jersey residential electricity prices from EIA table 5.6.A. For development only.",
+  "description": "Test plugin that sends New Jersey residential electricity prices from EIA table 5.6.A. For development tests only.",
   "maintainers": ["jamditis"],
-  "version": "0.1.0",
+  "version": "0.1.1",
   "hostApi": "2026-12",
   "permissions": ["datasets:connect"],
   "datasets": [{
