@@ -2,7 +2,7 @@
   "feedVersion": 1,
   "plugin": "walk-electricity-test",
   "dataset": "electricity-price",
-  "generatedAt": "2026-12-21T22:06:04Z",
+  "generatedAt": "2026-12-21T22:09:50Z",
   "data": {
     "label": "Average residential electricity price in New Jersey",
     "unit": "cents_kwh",
