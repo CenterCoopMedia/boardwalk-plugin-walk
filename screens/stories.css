@@ -1,0 +1,12 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #0f1f38; background: #fff; font: 16px/1.5 system-ui, sans-serif; }
+main { padding: 24px; }
+h1 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; }
+p { margin: 0 0 16px; }
+ol { margin: 0; padding: 0; list-style: none; }
+li { padding: 16px 0; border-top: 1px solid #c5ccd6; }
+h2 { margin: 0 0 4px; font-size: 18px; line-height: 1.35; overflow-wrap: anywhere; }
+time { color: #43506a; font-size: 14px; }
+li p { margin: 8px 0 0; }
+#status:empty { display: none; }

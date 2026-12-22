@@ -1,12 +1,12 @@
 {
   "manifestVersion": 1,
   "id": "walk-electricity-test",
-  "name": "Electricity walk test",
-  "description": "Test plugin that sends New Jersey residential electricity prices from EIA table 5.6.A. For development tests only.",
+  "name": "Newest stories test",
+  "description": "Test plugin with one screen that lists the five newest public posts of one section. For development tests only.",
   "maintainers": ["jamditis"],
-  "version": "0.1.1",
+  "version": "0.2.0",
   "hostApi": "2026-12",
-  "permissions": ["datasets:connect"],
+  "permissions": ["datasets:connect", "content:read", "screens"],
   "datasets": [{
     "key": "electricity-price",
     "title": "Residential electricity price in New Jersey",
@@ -15,7 +15,7 @@
     "schema": "schemas/electricity-price.schema.json",
     "feed": "data/electricity-price.json"
   }],
-  "screens": [],
+  "screens": [{ "id": "stories", "title": "Newest stories", "entry": "screens/stories.html", "icon": "file" }],
   "embeds": [],
   "secrets": []
 }
